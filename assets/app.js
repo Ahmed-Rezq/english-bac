@@ -5,7 +5,7 @@ const UNITS = [
     n: 1,
     name: "الوحدة الأولى",
     image: "assets/img/unit-1.jpg",
-    alt: "الشخصية بتسلّم وبتضحك",
+    alt: "الشخصية شايلة لافتة UNIT 1",
     lessons: 5,
     videos: [
       {
@@ -35,7 +35,7 @@ const UNITS = [
     n: 2,
     name: "الوحدة التانية",
     image: "assets/img/unit-2.jpg",
-    alt: "الشخصية بتفكر وإيدها على دقنها",
+    alt: "الشخصية شايلة لافتة UNIT 2 فوق دماغها",
     lessons: 5,
     videos: [
       {
@@ -58,7 +58,7 @@ const UNITS = [
     n: 3,
     name: "الوحدة التالتة",
     image: "assets/img/unit-3.jpg",
-    alt: "الشخصية بتدي علامة تمام وبتضحك",
+    alt: "الشخصية شايلة لافتة UNIT 3 على صدرها",
     lessons: 4,
     videos: [
       {
@@ -156,7 +156,6 @@ function cardMarkup(unit, openFirst) {
   <article class="unit-card">
     <div class="unit-tile">
       <img src="${unit.image}" alt="${unit.alt}" loading="lazy" width="900" height="1200">
-      <span class="unit-badge"><span>الوحدة</span><b>${ar(unit.n)}</b></span>
       <div class="unit-name">
         <h3>${unit.name}</h3>
         <p>${ar(unit.lessons)} دروس · ${durationLabel(totalSeconds(unit))}</p>
@@ -178,6 +177,25 @@ document.getElementById("stats").innerHTML = `
   <span class="stat"><b>${ar(UNITS.length)}</b> وحدات</span>
   <span class="stat"><b>${ar(allVideos)}</b> فيديوهات</span>
   <span class="stat"><b>${ar(Math.floor(allSeconds / 3600))} ساعة و${ar(Math.round((allSeconds % 3600) / 60))} دقيقة</b> إجمالي الشرح</span>`;
+
+/* الوضع الليلي */
+(function () {
+  const root = document.documentElement;
+  const btn = document.getElementById("theme-toggle");
+  const sync = () => {
+    const dark = root.getAttribute("data-theme") === "dark";
+    btn.setAttribute("aria-pressed", String(dark));
+    btn.setAttribute("aria-label", dark ? "الوضع النهاري" : "الوضع الليلي");
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", dark ? "#080f19" : "#f6f1e9");
+  };
+  btn.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    sync();
+  });
+  sync();
+})();
 
 const OPEN_FIRST = new URLSearchParams(location.search).get("open") === "1";
 document.getElementById("grid").innerHTML = UNITS.map((u) => cardMarkup(u, OPEN_FIRST)).join("");

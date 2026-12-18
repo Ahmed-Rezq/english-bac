@@ -11,6 +11,14 @@
 <meta property="og:image" content="assets/img/mark.png">
 <link rel="icon" href="assets/img/icon-192.png">
 <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+})();
+</script>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -24,7 +32,18 @@
         <span class="brand__sub">تانية بكالوريا</span>
       </span>
     </a>
-    <span class="pill"><span class="pill__dot"></span>أول تلات وحدات</span>
+    <div class="topbar__tools">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="الوضع الليلي" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"></circle>
+          <path d="M12 2.6v2.2M12 19.2v2.2M4.4 12H2.2M21.8 12h-2.2M6.3 6.3 4.7 4.7M19.3 19.3l-1.6-1.6M17.7 6.3l1.6-1.6M4.7 19.3l1.6-1.6"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.4 14.2A8.6 8.6 0 0 1 9.8 3.6a8.7 8.7 0 1 0 10.6 10.6z"></path>
+        </svg>
+      </button>
+      <span class="pill"><span class="pill__dot"></span>أول تلات وحدات</span>
+    </div>
   </header>
 
   <main>
