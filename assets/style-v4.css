@@ -1,4 +1,4 @@
-@import url("fonts/fonts.css");
+@import url("fonts/fonts-v4.css");
 
 /* ============================================================
    ENGLISH — مراجعة تانية بكالوريا
@@ -132,16 +132,19 @@ body::before {
   min-width: 0;
 }
 
-.brand__mark {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
+.brand__lock {
   display: block;
+  height: 62px;
+  width: auto;
   flex: none;
-  box-shadow: 0 6px 16px -6px rgba(10, 26, 46, 0.6);
-  outline: 2px solid var(--ring);
-  outline-offset: -2px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px -12px rgba(10, 26, 46, 0.55);
 }
+
+.brand__lock--dark { display: none; }
+
+[data-theme="dark"] .brand__lock--light { display: none; }
+[data-theme="dark"] .brand__lock--dark { display: block; }
 
 .brand__text { display: block; line-height: 1.25; min-width: 0; }
 
@@ -628,8 +631,7 @@ body::before {
 }
 
 @media (max-width: 380px) {
-  .brand__name { font-size: 13px; }
-  .brand__sub { font-size: 10.5px; }
+  .brand__lock { height: 54px; border-radius: 9px; }
   .pill { font-size: 11px; padding: 6px 10px; }
   .page { padding: 16px 16px 56px; }
   .theme-toggle { width: 36px; height: 36px; }
@@ -638,7 +640,7 @@ body::before {
 @media (min-width: 560px) {
   .page { padding: 24px 28px 72px; }
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .brand__mark { width: 46px; height: 46px; }
+  .brand__lock { height: 74px; border-radius: 12px; }
   .hero__mark { max-width: 300px; }
 }
 

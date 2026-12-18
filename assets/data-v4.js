@@ -4,7 +4,7 @@ window.SITE = {
     {
       n: 1,
       title: "الوحدة الأولى",
-      img: "assets/img/unit-1-v3.jpg",
+      img: "assets/img/unit-1-v4.jpg",
       videos: [
         {
           id: "Igx5TySwrac",
@@ -32,7 +32,7 @@ window.SITE = {
     {
       n: 2,
       title: "الوحدة التانية",
-      img: "assets/img/unit-2-v3.jpg",
+      img: "assets/img/unit-2-v4.jpg",
       videos: [
         {
           id: "VFviKvqoq9E",
@@ -53,7 +53,7 @@ window.SITE = {
     {
       n: 3,
       title: "الوحدة التالتة",
-      img: "assets/img/unit-3-v3.jpg",
+      img: "assets/img/unit-3-v4.jpg",
       videos: [
         {
           id: "nV36JzqMHCs",
