@@ -1,16 +1,13 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>مراجعة الإنجليزي — تانية بكالوريا</title>
-<meta name="description" content="مراجعة الإنجليزي لأول تلات وحدات لتانية بكالوريا: فيديو مراجعة لكل وحدة، وخطة الدروس بتقسيمتها بالتوقيت.">
+<meta name="description" content="مراجعة الإنجليزي لتانية بكالوريا: أول تلات وحدات، فيديو المراجعة كامل وكل درس بلينك على توقيته، وخطة مراجعة في ٣ أسابيع.">
 <meta name="theme-color" content="#f6f1e9">
-<meta property="og:title" content="مراجعة الإنجليزي — تانية بكالوريا">
-<meta property="og:description" content="فيديو مراجعة لكل وحدة، وخطة الدروس بتقسيمتها بالتوقيت.">
-<meta property="og:image" content="assets/img/mark.png">
-<link rel="icon" href="assets/img/icon-192.png">
-<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="icon" href="assets/img/favicon-v3.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icon-192-v3.png">
 <script>
 (function () {
   var saved = null;
@@ -19,63 +16,64 @@
   document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
 })();
 </script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style-v3.css">
 </head>
-<body>
+<body data-page="home">
 <div class="page">
-
   <header class="topbar">
-    <a class="brand" href="#">
-      <img class="brand__mark" src="assets/img/icon.png" alt="ENGLISH" width="46" height="46">
-      <span class="brand__text">
-        <span class="brand__name">مراجعة الإنجليزي</span>
-        <span class="brand__sub">تانية بكالوريا</span>
-      </span>
-    </a>
-    <div class="topbar__tools">
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="الوضع الليلي" aria-pressed="false">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4.2"></circle>
-          <path d="M12 2.6v2.2M12 19.2v2.2M4.4 12H2.2M21.8 12h-2.2M6.3 6.3 4.7 4.7M19.3 19.3l-1.6-1.6M17.7 6.3l1.6-1.6M4.7 19.3l1.6-1.6"></path>
-        </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M20.4 14.2A8.6 8.6 0 0 1 9.8 3.6a8.7 8.7 0 1 0 10.6 10.6z"></path>
-        </svg>
-      </button>
-      <span class="pill"><span class="pill__dot"></span>أول تلات وحدات</span>
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/img/icon-v3.png" alt="" width="42" height="42">
+        <span class="brand__text">
+          <span class="brand__name">مراجعة الإنجليزي</span>
+          <span class="brand__sub">تانية بكالوريا</span>
+        </span>
+      </a>
+      <div class="topbar__tools">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="الوضع الليلي" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <path d="M12 2.6v2.2M12 19.2v2.2M4.4 12H2.2M21.8 12h-2.2M6.3 6.3 4.7 4.7M19.3 19.3l-1.6-1.6M17.7 6.3l1.6-1.6M4.7 19.3l1.6-1.6"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.4 14.2A8.6 8.6 0 0 1 9.8 3.6a8.7 8.7 0 1 0 10.6 10.6z"></path>
+          </svg>
+        </button>
+        <span class="pill"><span class="pill__dot"></span>أول تلات وحدات</span>
+      </div>
+    </header>
+  <main class="hero">
+    <div class="hero__copy">
+      <p class="hero__eyebrow">تانية بكالوريا · لغة إنجليزية</p>
+      <h1>مراجعة <em>الإنجليزي</em> لأول تلات وحدات</h1>
+      <p class="hero__lead">كل وحدة ليها صفحة لوحدها: فيديو المراجعة كامل، وكل درس بلينك بيفتح على توقيته بالظبط، وشريط بيوريك خلّصت فين.</p>
+      <div class="hero__stats" id="hero-stats"></div>
     </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero__copy">
-        <p class="hero__eyebrow">تانية بكالوريا · لغة إنجليزية</p>
-        <h1>مراجعة <em>الإنجليزي</em> لأول تلات وحدات</h1>
-        <p class="hero__lead">
-          كل وحدة ليها مربع لوحدها: فيديو المراجعة، وخطة الدروس بتقسيمتها زي ما هي في الفيديو بالتوقيت، عشان توصل لأي جزء على طول.
-        </p>
-        <div class="hero__stats" id="stats"></div>
-      </div>
-      <div class="hero__mark">
-        <img src="assets/img/mark.png" alt="الشخصية شايلة كلمة ENGLISH" width="512" height="512">
-      </div>
-    </section>
-
-    <section class="units" aria-labelledby="units-title">
-      <div class="units__head">
-        <h2 id="units-title">الوحدات</h2>
-        <span class="units__count" id="units-count"></span>
-      </div>
-      <div class="grid" id="grid"></div>
-    </section>
+    <div class="hero__mark">
+      <img src="assets/img/mark-v3.png" alt="اللوجو: شخصية شايلة كلمة ENGLISH" width="512" height="512">
+    </div>
   </main>
 
-  <footer class="foot">
-    <span><span class="dot"></span>مراجعة الإنجليزي · تانية بكالوريا</span>
-    <span>الفيديوهات: مستر محمود رضوان — انجلشاوي</span>
-  </footer>
+  <section class="units">
+    <div class="units__head">
+      <h2>الوحدات</h2>
+      <span class="units__count">٣ وحدات</span>
+    </div>
+    <div class="grid" id="units"></div>
+  </section>
 
+  <a class="plan-cta" href="plan.html">
+    <div class="plan-cta__body">
+      <h2>خطة المراجعة في ٣ أسابيع</h2>
+      <p>الـ٢١ درس مقسمين على ٣ أسابيع بالترتيب — كل أسبوع وحدة كاملة، ومعاك تقدم بيتحفظ.</p>
+    </div>
+    <span class="btn">شوف الخطة</span>
+  </a>
+  <footer class="foot">
+      <span>مراجعة الإنجليزي · تانية بكالوريا</span>
+      <span><span class="dot"></span>شرح مستر محمود رضوان — انجلشاوي</span>
+    </footer>
 </div>
-<script src="assets/app.js"></script>
+<script src="assets/data-v3.js"></script>
+<script src="assets/app-v3.js"></script>
 </body>
 </html>
